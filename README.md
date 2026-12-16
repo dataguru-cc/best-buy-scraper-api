@@ -68,78 +68,135 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "sku": "string",
-  "title": "string",
-  "brand": "string",
-  "model_number": "string",
-  "upc": "string",
-  "url": "https://example.com/...",
+  "sku": "10190062",
+  "title": "Apple - AirPods 4 - White",
+  "brand": "Apple",
+  "model_number": "MXP63LL/A",
+  "upc": "195949688522",
+  "url": "https://www.bestbuy.com/product/apple-airpods-4-white/JJGCQ83JQ5",
   "categories": [
-    "string"
+    "Headphones",
+    "Earbud & In-Ear Headphones"
   ],
   "price": {
-    "current_price": 0.0,
-    "regular_price": 0.0,
-    "savings": 0.0,
-    "savings_percentage": 0.0,
+    "current_price": 114.99,
+    "regular_price": 155.0,
+    "savings": 40.01,
+    "savings_percentage": 25.0,
     "currency": "USD",
-    "open_box_options": [
-      {
-        "condition": "string",
-        "price": 0.0,
-        "pdp_url": "https://example.com/...",
-        "availability": "string"
-      }
-    ]
+    "open_box_options": []
   },
   "rating": {
-    "average_rating": 0.0,
-    "review_count": 0,
-    "review_summary": "string"
+    "average_rating": 4.7,
+    "review_count": 11720,
+    "review_summary": null
   },
   "qa_stats": {
-    "answered_questions": 0
+    "answered_questions": 82
   },
   "availability": {
-    "in_stock": false,
-    "status": "string"
+    "in_stock": true,
+    "status": "InStock"
   },
-  "description": "string",
-  "bullet_descriptions": [
-    "string"
-  ],
-  "specifications": {},
+  "description": "AirPods 4-a totally transformed audio experience with Voice Isolation, Siri Interactions, and Personalized Spatial Audio. Featuring an updated fit for all-day comfort.",
+  "bullet_descriptions": [],
+  "specifications": {
+    "Key Specs": {
+      "Noise Cancelling (Active)": "false",
+      "Connection Type": "Wireless",
+      "Wireless Connectivity": "Bluetooth",
+      "True Wireless": "true",
+      "Water Resistant": "true",
+      "Built-In Microphone": "true",
+      "Carrying Case": "true",
+      "Headphone Fit": "In-Ear",
+      "Battery Life": "5 hours",
+      "Works With": "Apple Home"
+    },
+    "General": {
+      "Brand": "Apple",
+      "Model Number": "MXP63LL/A",
+      "Product Name": "AirPods 4",
+      "Color": "White",
+      "Series": "AirPods 4"
+    },
+    "Audio": {
+      "Noise Cancelling (Active)": "false",
+      "Sound Isolating": "true"
+    },
+    "Connectivity": {
+      "Connection Type": "Wireless",
+      "Wireless Connectivity": "Bluetooth",
+      "True Wireless": "true",
+      "Bluetooth Version": "5.3"
+    },
+    "Features": {
+      "Water Resistant": "true",
+      "Built-In Microphone": "true",
+      "Carrying Case": "true",
+      "Controls": "Call, Mute, Voice assistant"
+    },
+    "Design": {
+      "Headphone Fit": "In-Ear",
+      "Style": "General use"
+    },
+    "Power": {
+      "Rechargeable": "true",
+      "Battery Life": "5 hours",
+      "Charging Accessory Included": "Case",
+      "Battery Life Provided by Charging Case": "30 hours",
+      "Charging Interface(s)": "USB-C"
+    },
+    "Compatibility": {
+      "Works With": "Apple Home"
+    },
+    "Dimensions": {
+      "Product Height": "1.19 inches",
+      "Product Width": "0.72 inches",
+      "Product Length": "3.2 inches",
+      "Product Weight": "0.009375 pounds"
+    },
+    "Warranty": {
+      "Warranty - Parts": "1 year limited warrany",
+      "Warranty - Labor": "1 year limited warranty"
+    },
+    "Other": {
+      "UPC": "195949688522"
+    }
+  },
   "specifications_detailed": [
     {
-      "category": "string",
-      "name": "string",
-      "value": "string",
-      "definition": "string"
+      "category": "Key Specs",
+      "name": "Wireless Connectivity",
+      "value": "Bluetooth",
+      "definition": "The manner in which a device sends data to another device over a short distance without the use of wires or cables."
+    },
+    {
+      "category": "Key Specs",
+      "name": "True Wireless",
+      "value": "true",
+      "definition": "These headphones not only lack wires between the device and headphones, they also lack wires between the headphones themselves. (true wireless is really only possible with in-ear headphones)"
+    },
+    {
+      "category": "Key Specs",
+      "name": "Water Resistant",
+      "value": "true",
+      "definition": "Resists some degree of water penetration."
     }
   ],
   "images": [
-    "string"
+    "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/ed0cfc76-5b94-4e84-af82-a3cc7cff60e4.jpg"
   ],
-  "variants": [
-    {
-      "bsin": "string",
-      "sku": "string",
-      "options": [
-        {
-          "name": "string",
-          "value": "string"
-        }
-      ]
-    }
-  ],
+  "variants": [],
   "badges": [
-    "string"
+    "Top Rated",
+    "Trending Deal"
   ],
   "seller": {
-    "name": "Best Buy",
-    "type": "1P"
+    "name": "UNITED TECHNOLOGY",
+    "type": "3P"
   },
-  "return_policy_url": "https://example.com/...",
+  "return_policy_url": "https://www.bestbuy.com/site/help-topics/return-exchange-policy/pcmcat260800050014.c?id=pcmcat260800050014",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
