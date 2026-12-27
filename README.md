@@ -44,7 +44,7 @@ Get product details from a BestBuy.com product URL, including price, ratings, sp
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/bestbuy/products/details`
 - Price: $0.02 per successful request ($20.00 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/bestbuy-product-details/
 - Documentation: https://dataguru.cc/documentation/bestbuy-product-details/
 
